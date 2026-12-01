@@ -4,6 +4,7 @@ export type PageFormatId = 'A4' | 'BOOK_155x230';
 export type ContentKind =
   'paragraph' | 'heading' | 'subheading' | 'quote' | 'list' | 'illustration';
 export type PageTemplateId = 'A' | 'B' | 'C' | 'D' | 'E1' | 'E2';
+export type DetectedValueOrigin = 'detected' | 'suggested' | 'manual';
 
 export interface PageFormat {
   id: PageFormatId;
@@ -40,6 +41,19 @@ export interface TextStyle {
   lineHeightPt: number;
   color: string;
   align: 'left' | 'center' | 'right' | 'justify';
+}
+
+export interface ReferenceProfile {
+  id: string;
+  label: string;
+  widthMm: number;
+  heightMm: number;
+  dominantColors: string[];
+  estimatedTextAreaRatio: number;
+  suggestedFontFamily: string;
+  fontConfidence: number;
+  origin: DetectedValueOrigin;
+  approved: boolean;
 }
 
 export interface LayoutElement {

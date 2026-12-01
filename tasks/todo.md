@@ -10,7 +10,7 @@
   - Verify: `npm test -- --run layout`
   - Files: `packages/layout/**`, `tests/layout/**`
 
-- [ ] Task: Adicionar análise de referências com perfil revisável
+- [x] Task: Adicionar análise de referências com perfil revisável
   - Acceptance: referências importadas produzem parâmetros com origem e confiança.
   - Verify: `npm test -- --run reference`
   - Files: `packages/reference/**`, `tests/reference/**`

@@ -6,6 +6,7 @@ export default defineConfig({
     alias: {
       '@bookdesigner/model': resolve(__dirname, 'packages/model/src/index.ts'),
       '@bookdesigner/layout': resolve(__dirname, 'packages/layout/src/index.ts'),
+      '@bookdesigner/reference': resolve(__dirname, 'packages/reference/src/index.ts'),
     },
   },
   test: {
