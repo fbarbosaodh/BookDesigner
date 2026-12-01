@@ -1,0 +1,15 @@
+import { resolve } from 'node:path';
+import { defineConfig } from 'vitest/config';
+
+export default defineConfig({
+  resolve: {
+    alias: {
+      '@bookdesigner/model': resolve(__dirname, 'packages/model/src/index.ts'),
+      '@bookdesigner/layout': resolve(__dirname, 'packages/layout/src/index.ts'),
+    },
+  },
+  test: {
+    include: ['tests/**/*.test.ts'],
+    passWithNoTests: false,
+  },
+});

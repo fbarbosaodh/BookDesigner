@@ -1,0 +1,23 @@
+{
+  "name": "bookdesigner",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Diagramação editorial inteligente e editável para Windows.",
+  "packageManager": "npm@10",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "test": "vitest",
+    "lint": "tsc --noEmit",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
