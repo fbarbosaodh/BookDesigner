@@ -15,7 +15,7 @@
   - Verify: `npm test -- --run reference`
   - Files: `packages/reference/**`, `tests/reference/**`
 
-- [ ] Task: Adicionar classificação editorial explicável
+- [x] Task: Adicionar classificação editorial explicável
   - Acceptance: seis modelos são selecionáveis com confiança e justificativa.
   - Verify: `npm test -- --run editorial`
   - Files: `packages/editorial/**`, `tests/editorial/**`

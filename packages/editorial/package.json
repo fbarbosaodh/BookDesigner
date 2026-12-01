@@ -1,0 +1,10 @@
+{
+  "name": "@bookdesigner/editorial",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@bookdesigner/model": "0.1.0"
+  }
+}

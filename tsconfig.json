@@ -3,6 +3,7 @@
   "references": [
     { "path": "./packages/model" },
     { "path": "./packages/layout" },
-    { "path": "./packages/reference" }
+    { "path": "./packages/reference" },
+    { "path": "./packages/editorial" }
   ]
 }
